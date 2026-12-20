@@ -1,0 +1,6 @@
+[
+  { "name": "1-approach.jpg", "query": "?shot=chase&seed=11" },
+  { "name": "2-cockpit.jpg", "query": "?shot=cockpit&seed=5" },
+  { "name": "3-title.jpg", "query": "?shot=title&seed=3" },
+  { "name": "4-landing.jpg", "query": "?shot=landing&seed=7" }
+]

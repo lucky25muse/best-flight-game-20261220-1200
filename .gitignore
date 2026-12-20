@@ -1,0 +1,9 @@
+out/
+*.log
+node_modules/
+_capture_skyward.mjs
+_debug_shots.mjs
+_smoke.mjs
+cdp_profile/
+cdp_profile2/
+_tmpchk/
